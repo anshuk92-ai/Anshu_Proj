@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1040" viewBox="0 0 1600 1040" role="img" aria-labelledby="title desc">
+  <title id="title">Cardiolipin acylation and deacylation</title>
+  <desc id="desc">An illustration of cardiolipin remodeling. A cardiolipin molecule with four acyl chains is deacylated to monolysocardiolipin, then reacylated with an example acyl donor. Tail labels show chain length and number of double bonds.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="14" markerHeight="14" refX="10" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,10 L10,5 z" fill="#496b99"/>
+    </marker>
+    <marker id="arrowGreen" markerWidth="14" markerHeight="14" refX="10" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,10 L10,5 z" fill="#4d9c6d"/>
+    </marker>
+    <style>
+      .bg { fill: #f6f8fb; }
+      .panel { fill: #ffffff; stroke: #d6ddeb; stroke-width: 3; }
+      .legend-box { fill: #fdfefe; stroke: #d6ddeb; stroke-width: 3; }
+      .callout { fill: #eef6ff; stroke: #c7d9ef; stroke-width: 3; }
+      .callout-green { fill: #edf8f1; stroke: #b9deca; stroke-width: 3; }
+      .title { font-family: Arial, Helvetica, sans-serif; font-size: 42px; font-weight: 700; fill: #1d3557; text-anchor: middle; }
+      .subtitle { font-family: Arial, Helvetica, sans-serif; font-size: 22px; fill: #53657d; text-anchor: middle; }
+      .panel-title { font-family: Arial, Helvetica, sans-serif; font-size: 30px; font-weight: 700; fill: #1d3557; text-anchor: middle; }
+      .panel-note { font-family: Arial, Helvetica, sans-serif; font-size: 20px; fill: #5e7087; text-anchor: middle; }
+      .species { font-family: Arial, Helvetica, sans-serif; font-size: 20px; font-weight: 700; fill: #29415c; text-anchor: middle; }
+      .body { font-family: Arial, Helvetica, sans-serif; font-size: 20px; fill: #2f435d; }
+      .body-center { font-family: Arial, Helvetica, sans-serif; font-size: 18px; fill: #5e7087; text-anchor: middle; }
+      .arrow-label { font-family: Arial, Helvetica, sans-serif; font-size: 28px; font-weight: 700; fill: #1d3557; text-anchor: middle; }
+      .arrow-sub { font-family: Arial, Helvetica, sans-serif; font-size: 18px; fill: #5e7087; text-anchor: middle; }
+      .legend-title { font-family: Arial, Helvetica, sans-serif; font-size: 28px; font-weight: 700; fill: #1d3557; }
+      .legend-text { font-family: Arial, Helvetica, sans-serif; font-size: 20px; fill: #2f435d; }
+      .tail-label { font-family: Arial, Helvetica, sans-serif; font-size: 18px; font-weight: 700; fill: #24415f; text-anchor: middle; }
+      .double-bond { font-family: Arial, Helvetica, sans-serif; font-size: 24px; font-weight: 700; fill: #1f4d6b; text-anchor: middle; }
+      .phosphate { fill: #ff6b6b; stroke: #c94646; stroke-width: 3; }
+      .glycerol { fill: #5aa5f2; stroke: #2f70b8; stroke-width: 3; }
+      .backbone { fill: none; stroke: #708090; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+      .tail-teal { fill: none; stroke: #2a9d8f; stroke-width: 10; stroke-linecap: round; stroke-linejoin: round; }
+      .tail-navy { fill: none; stroke: #4c78a8; stroke-width: 10; stroke-linecap: round; stroke-linejoin: round; }
+      .tail-orange { fill: none; stroke: #f4a261; stroke-width: 10; stroke-linecap: round; stroke-linejoin: round; }
+      .tail-green { fill: none; stroke: #59a96a; stroke-width: 10; stroke-linecap: round; stroke-linejoin: round; }
+      .vacant { fill: none; stroke: #a9b5c4; stroke-width: 4; stroke-dasharray: 12 10; stroke-linecap: round; }
+      .connector { fill: none; stroke: #496b99; stroke-width: 7; stroke-linecap: round; marker-end: url(#arrow); }
+      .connector-green { fill: none; stroke: #4d9c6d; stroke-width: 6; stroke-linecap: round; marker-end: url(#arrowGreen); }
+      .divider { stroke: #d9e1ef; stroke-width: 2; stroke-dasharray: 10 10; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1600" height="1040"/>
+
+  <text class="title" x="800" y="72">Cardiolipin remodeling: deacylation and reacylation</text>
+  <text class="subtitle" x="800" y="108">Deacylation removes one fatty acyl chain from cardiolipin (CL) to form monolysocardiolipin (MLCL); reacylation adds a new chain back.</text>
+  <text class="subtitle" x="800" y="138">The new cardiolipin species depends on the incoming chain length and the number of double bonds.</text>
+
+  <rect class="panel" x="70" y="170" width="420" height="610" rx="30"/>
+  <rect class="panel" x="590" y="170" width="420" height="610" rx="30"/>
+  <rect class="panel" x="1110" y="170" width="420" height="610" rx="30"/>
+
+  <text class="panel-title" x="280" y="215">Cardiolipin (CL)</text>
+  <text class="panel-note" x="280" y="245">Four acyl chains define the molecular species</text>
+
+  <g transform="translate(280 365)">
+    <line class="backbone" x1="-34" y1="-45" x2="-20" y2="-18"/>
+    <line class="backbone" x1="34" y1="-45" x2="20" y2="-18"/>
+    <line class="backbone" x1="-8" y1="-25" x2="8" y2="-25"/>
+    <circle class="phosphate" cx="-34" cy="-62" r="18"/>
+    <circle class="phosphate" cx="34" cy="-62" r="18"/>
+    <circle class="glycerol" cx="-20" cy="-18" r="16"/>
+    <circle class="glycerol" cx="20" cy="-18" r="16"/>
+
+    <polyline class="tail-teal" points="-52,2 -70,58 -50,112 -72,165 -52,220"/>
+    <text class="double-bond" x="-86" y="58">=</text>
+    <text class="double-bond" x="-86" y="112">=</text>
+    <text class="tail-label" x="-54" y="258">18:2</text>
+
+    <polyline class="tail-navy" points="-12,2 -12,68 10,122 -8,180 -8,228"/>
+    <text class="double-bond" x="20" y="122">=</text>
+    <text class="tail-label" x="-8" y="258">18:1</text>
+
+    <polyline class="tail-teal" points="12,2 30,58 10,112 32,165 12,220"/>
+    <text class="double-bond" x="46" y="58">=</text>
+    <text class="double-bond" x="46" y="112">=</text>
+    <text class="tail-label" x="14" y="258">18:2</text>
+
+    <polyline class="tail-orange" points="52,2 52,60 52,118 52,176"/>
+    <text class="tail-label" x="52" y="258">16:0</text>
+  </g>
+
+  <text class="species" x="280" y="662">Example starting species: 18:2 / 18:1 / 18:2 / 16:0</text>
+  <text class="body-center" x="280" y="700">A shorter, saturated chain such as 16:0 has no double bonds and stays relatively straight.</text>
+
+  <path class="connector" d="M500 405 H575"/>
+  <text class="arrow-label" x="538" y="340">Deacylation</text>
+  <text class="arrow-sub" x="538" y="366">lipase or phospholipase removes one acyl chain</text>
+
+  <rect class="callout" x="448" y="218" width="180" height="98" rx="20"/>
+  <text class="body" x="538" y="252" text-anchor="middle">Released acyl chain</text>
+  <polyline class="tail-orange" points="520,270 520,302 520,330"/>
+  <text class="tail-label" x="520" y="357">16:0 fatty acid</text>
+
+  <text class="panel-title" x="800" y="215">Monolysocardiolipin (MLCL)</text>
+  <text class="panel-note" x="800" y="245">One chain is missing, leaving a vacant reacylation site</text>
+
+  <g transform="translate(800 365)">
+    <line class="backbone" x1="-34" y1="-45" x2="-20" y2="-18"/>
+    <line class="backbone" x1="34" y1="-45" x2="20" y2="-18"/>
+    <line class="backbone" x1="-8" y1="-25" x2="8" y2="-25"/>
+    <circle class="phosphate" cx="-34" cy="-62" r="18"/>
+    <circle class="phosphate" cx="34" cy="-62" r="18"/>
+    <circle class="glycerol" cx="-20" cy="-18" r="16"/>
+    <circle class="glycerol" cx="20" cy="-18" r="16"/>
+
+    <polyline class="tail-teal" points="-52,2 -70,58 -50,112 -72,165 -52,220"/>
+    <text class="double-bond" x="-86" y="58">=</text>
+    <text class="double-bond" x="-86" y="112">=</text>
+    <text class="tail-label" x="-54" y="258">18:2</text>
+
+    <polyline class="tail-navy" points="-12,2 -12,68 10,122 -8,180 -8,228"/>
+    <text class="double-bond" x="20" y="122">=</text>
+    <text class="tail-label" x="-8" y="258">18:1</text>
+
+    <polyline class="tail-teal" points="12,2 30,58 10,112 32,165 12,220"/>
+    <text class="double-bond" x="46" y="58">=</text>
+    <text class="double-bond" x="46" y="112">=</text>
+    <text class="tail-label" x="14" y="258">18:2</text>
+
+    <line class="vacant" x1="52" y1="2" x2="52" y2="120"/>
+    <circle class="vacant" cx="52" cy="160" r="28"/>
+    <text class="tail-label" x="52" y="258">vacant</text>
+    <text class="body-center" x="52" y="202">OH</text>
+  </g>
+
+  <text class="species" x="800" y="662">MLCL species: 18:2 / 18:1 / 18:2 / missing</text>
+  <text class="body-center" x="800" y="700">The missing slot can be refilled by a new fatty acyl donor during reacylation.</text>
+
+  <path class="connector" d="M1020 405 H1095"/>
+  <text class="arrow-label" x="1058" y="340">Acylation / reacylation</text>
+  <text class="arrow-sub" x="1058" y="366">acyltransferase or tafazzin installs a new chain</text>
+
+  <rect class="callout-green" x="995" y="218" width="195" height="102" rx="20"/>
+  <text class="body" x="1092" y="252" text-anchor="middle">Example donor</text>
+  <polyline class="tail-green" points="1050,286 1070,250 1090,300 1110,250 1130,300 1150,248 1170,296"/>
+  <text class="double-bond" x="1075" y="278">=</text>
+  <text class="double-bond" x="1115" y="278">=</text>
+  <text class="double-bond" x="1155" y="276">=</text>
+  <text class="tail-label" x="1092" y="350">20:4-CoA</text>
+  <path class="connector-green" d="M1092 322 V368"/>
+
+  <text class="panel-title" x="1320" y="215">Reacylated cardiolipin</text>
+  <text class="panel-note" x="1320" y="245">The incoming chain sets the new CL identity</text>
+
+  <g transform="translate(1320 365)">
+    <line class="backbone" x1="-34" y1="-45" x2="-20" y2="-18"/>
+    <line class="backbone" x1="34" y1="-45" x2="20" y2="-18"/>
+    <line class="backbone" x1="-8" y1="-25" x2="8" y2="-25"/>
+    <circle class="phosphate" cx="-34" cy="-62" r="18"/>
+    <circle class="phosphate" cx="34" cy="-62" r="18"/>
+    <circle class="glycerol" cx="-20" cy="-18" r="16"/>
+    <circle class="glycerol" cx="20" cy="-18" r="16"/>
+
+    <polyline class="tail-teal" points="-52,2 -70,58 -50,112 -72,165 -52,220"/>
+    <text class="double-bond" x="-86" y="58">=</text>
+    <text class="double-bond" x="-86" y="112">=</text>
+    <text class="tail-label" x="-54" y="258">18:2</text>
+
+    <polyline class="tail-navy" points="-12,2 -12,68 10,122 -8,180 -8,228"/>
+    <text class="double-bond" x="20" y="122">=</text>
+    <text class="tail-label" x="-8" y="258">18:1</text>
+
+    <polyline class="tail-teal" points="12,2 30,58 10,112 32,165 12,220"/>
+    <text class="double-bond" x="46" y="58">=</text>
+    <text class="double-bond" x="46" y="112">=</text>
+    <text class="tail-label" x="14" y="258">18:2</text>
+
+    <polyline class="tail-green" points="52,2 76,56 54,106 82,158 56,208 86,260"/>
+    <text class="double-bond" x="96" y="54">=</text>
+    <text class="double-bond" x="96" y="104">=</text>
+    <text class="double-bond" x="102" y="154">=</text>
+    <text class="double-bond" x="106" y="206">=</text>
+    <text class="tail-label" x="86" y="292">20:4</text>
+  </g>
+
+  <text class="species" x="1320" y="662">Example remodeled species: 18:2 / 18:1 / 18:2 / 20:4</text>
+  <text class="body-center" x="1320" y="700">Changing the donor changes carbon length and unsaturation, so multiple CL species can be generated.</text>
+
+  <line class="divider" x1="540" y1="740" x2="1060" y2="740"/>
+
+  <rect class="legend-box" x="70" y="815" width="1460" height="165" rx="28"/>
+  <text class="legend-title" x="105" y="860">How to read the tails</text>
+  <text class="legend-text" x="105" y="894">Notation C:D means carbons : double bonds. Longer tails indicate more carbons; kinks and "=" marks indicate unsaturation.</text>
+
+  <polyline class="tail-orange" points="320,874 320,910 320,944"/>
+  <text class="legend-text" x="360" y="904">16:0 = 16 carbons, 0 double bonds</text>
+
+  <polyline class="tail-teal" points="760,874 780,906 760,940 780,974"/>
+  <text class="double-bond" x="798" y="906">=</text>
+  <text class="double-bond" x="798" y="940">=</text>
+  <text class="legend-text" x="900" y="922">18:2 = 18 carbons, 2 double bonds</text>
+
+  <polyline class="tail-green" points="1170,874 1192,906 1172,938 1196,970 1176,1002"/>
+  <text class="double-bond" x="1216" y="906">=</text>
+  <text class="double-bond" x="1218" y="938">=</text>
+  <text class="double-bond" x="1222" y="970">=</text>
+  <text class="double-bond" x="1226" y="1002">=</text>
+  <text class="legend-text" x="1360" y="922">20:4 = 20 carbons, 4 double bonds</text>
+</svg>
