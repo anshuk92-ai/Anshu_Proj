@@ -152,16 +152,27 @@ def build_cv(path):
     add_section_heading(doc, "Professional Profile (Extraordinary Ability Overview)")
     add_body(
         doc,
-        "Dr. Anshu Kumari is a biomedical scientist with sustained national and international recognition "
-        "for original contributions at the interface of mitochondrial ion-channel biophysics, cardiovascular "
-        "disease mechanisms, and near-infrared nanomedicine. She has authored peer-reviewed publications in "
-        "high-impact journals (including Basic Research in Cardiology, Communications Biology, Nanoscale Advances, "
-        "Scientific Reports, and ACS journals), holds granted Indian patents on NIR bioimaging and amino-acid "
-        "nanocarriers, and has secured competitive extramural support as Principal Investigator of an American "
-        "Heart Association (AHA) Postdoctoral Fellowship. Her record further includes national research "
-        "fellowships (INSPIRE–DST; MHRD), international travel awards (SPIE; SERB–ITS), professional society "
-        "leadership, and extensive peer-review/editorial service—evidence consistent with sustained acclaim "
-        "and original contributions of major significance in the biomedical sciences.",
+        "Dr. Anshu Kumari is a biomedical scientist with sustained national and international recognition for "
+        "original contributions spanning mitochondrial ion-channel biophysics, cardiovascular disease mechanisms, "
+        "and near-infrared (NIR) nanomedicine. She has published peer-reviewed research in high-impact journals—"
+        "including Basic Research in Cardiology, Communications Biology, Nanoscale Advances, Scientific Reports, "
+        "and leading ACS titles—and is an inventor on two granted Indian patents covering NIR fluorescence "
+        "bioimaging compositions and essential amino acid–based biodegradable nanocarriers for imaging and "
+        "targeted drug delivery. As Principal Investigator of an American Heart Association (AHA) Postdoctoral "
+        "Fellowship, she has independently secured competitive extramural funding to advance cardiolipin "
+        "regulation of the mitochondrial calcium uniporter in Barth syndrome.",
+        after=4,
+        size=10.5,
+    )
+    add_body(
+        doc,
+        "Her record of distinction further includes nationally competitive research fellowships (INSPIRE–DST; "
+        "MHRD Teaching Assistant Fellowship), international awards for scholarly presentation (SPIE Officer and "
+        "Student Travel Grants; SERB–ITS Travel Grant), society leadership as Treasurer of the SPIE Student "
+        "Chapter at IIT Indore, and ongoing service as Review Editor and ad hoc reviewer for multiple "
+        "international journals. Together, these achievements demonstrate sustained acclaim, critical peer "
+        "recognition, and original contributions of major significance in the biomedical sciences—criteria "
+        "central to classification as an individual of extraordinary ability.",
         after=6,
         size=10.5,
     )
@@ -412,17 +423,27 @@ def build_cv(path):
     add_section_heading(doc, "Research Focus and Original Contributions")
     add_body(
         doc,
-        "Dr. Kumari’s research addresses molecular and cellular mechanisms of cardiovascular and mitochondrial disease "
-        "using interdisciplinary biophysical and biomedical engineering approaches. She specializes in ion-channel "
-        "biophysics and electrophysiology, with extensive experience in mitochondrial patch-clamp recording. Current "
-        "work investigates mitochondrial calcium signaling and dysfunction in Barth syndrome using patient-derived "
-        "iPSC-cardiomyocytes, integrating CRISPR/Cas9 genome editing, molecular biology, optical mapping, calcium "
-        "imaging, Western blotting, qPCR, and confocal microscopy. Earlier original contributions established "
-        "near-infrared and multiphoton imaging strategies based on free and nanoencapsulated indocyanine green, "
-        "protease-responsive amino-acid nanocarriers, and related theranostic nanomaterials—work that led to "
-        "granted patents and peer-reviewed publications. Collectively, these contributions aim to translate "
-        "fundamental mitochondrial and nanomedicine discoveries into therapeutic strategies for cardiovascular "
-        "and mitochondrial disorders.",
+        "Dr. Kumari’s research focuses on the molecular and cellular mechanisms of cardiovascular and mitochondrial "
+        "disease using interdisciplinary biophysical and biomedical engineering approaches. She specializes in "
+        "ion-channel biophysics and electrophysiology and brings more than five years of dedicated experience in "
+        "mitochondrial patch-clamp recording, together with a broader research career exceeding fifteen years. "
+        "Her current work investigates mitochondrial calcium signaling and dysfunction in Barth syndrome using "
+        "patient-derived iPSC-cardiomyocytes. She integrates CRISPR/Cas9 genome editing, molecular biology, "
+        "optical mapping, calcium imaging, Western blotting, qPCR, and confocal microscopy to define how "
+        "cardiolipin and MCU-complex biology drive disease phenotypes and to identify points of therapeutic "
+        "intervention.",
+        after=4,
+        size=10.5,
+    )
+    add_body(
+        doc,
+        "Her earlier original contributions established NIR and multiphoton imaging strategies based on free and "
+        "nanoencapsulated indocyanine green, protease-responsive essential amino acid nanocarriers, and related "
+        "theranostic nanomaterials for biomedical imaging and targeted delivery. That body of work resulted in "
+        "granted patents and multiple peer-reviewed publications and continues to inform her translational "
+        "perspective. Across both stages of her career, Dr. Kumari’s goal is to convert fundamental discoveries "
+        "in mitochondrial biophysics and nanomedicine into novel strategies for diagnosing and treating "
+        "cardiovascular and mitochondrial disorders.",
         after=6,
         size=10.5,
     )
